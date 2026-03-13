@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index.css">
+    <script>
+       function signup()
+     {  
+         let email=document.getElementById("email").value;
+        let pass=document.getElementById("pass").value;
+        let conf=document.getElementById("conf").value;
+       
+         if(email==""||pass==""||conf==""){
+            alert ("Please fill all the fields !");
+            return false;
+        }
+         if(pass!=conf){
+       
+                 alert("Incorrect Password !");
+                 return false;
+        }
+        else{
+             alert("Registered Successfully !🎉");
+        }
+    }     
+    </script>
+    <title>Login Form</title>
+</head>
+<body>
+    <div class="d1">
+        <h2 class="h1">Sign Up</h2>
+        <p><b>Username or Email:</b></p>
+        <input type="email"id="email" placeholder="Enter email or username ">
+        <p><b>Password:</b></p>
+        <input type="password"id="pass" placeholder="Enter password">
+           <p><b>Confirm Password:</b></p>
+        <input type="password" id="conf"placeholder="Confirm password">
+        <p class="b1"><button  onclick="signup()">sign up</button></p>
+        <p class="p1"><a href="index.html" >Sign In</a><a href="signup.html" class="active" >Sign Up</a></p>
+
+    </div>
+</body>
+</html>
